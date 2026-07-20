@@ -92,7 +92,7 @@ TODO
 Relationships:
 TODO
 
-## Learning Strategy
+## [Learning Strategy](WTE-009-Learning-Strategy.md)
 Status: TODO
 Definition:
 TODO

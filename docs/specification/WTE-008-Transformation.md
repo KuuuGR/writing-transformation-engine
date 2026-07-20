@@ -11,6 +11,8 @@ Last Updated:
 
 A Transformation executes the conversion of one representation into another. A Transformation consumes a Representation Mapping. A Transformation itself contains no mapping knowledge. It represents behaviour, not a data model.
 
+Related specification: [WTE-009 Learning Strategy](WTE-009-Learning-Strategy.md).
+
 # Motivation
 
 Representation knowledge and execution should remain independent. The same Representation Mapping may be reused by many Transformations. Separating behaviour from knowledge improves reuse, validation, and extensibility.

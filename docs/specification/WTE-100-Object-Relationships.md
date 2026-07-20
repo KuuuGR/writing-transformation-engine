@@ -21,6 +21,7 @@ Architectural constraints are consolidated in [WTE-101 Architectural Invariants]
 - [Writing System](WTE-006-Writing-System.md)
 - [Representation Mapping](WTE-007-Representation-Mapping.md)
 - [Transformation](WTE-008-Transformation.md)
+- [Learning Strategy](WTE-009-Learning-Strategy.md)
 
 # Relationship Overview
 
@@ -72,6 +73,36 @@ is consumed by
 Transformation
 ```
 
+---
+
+```text
+Learning Strategy
+↓
+selects
+↓
+Analysis Layer
+```
+
+---
+
+```text
+Learning Strategy
+↓
+selects
+↓
+Writing System
+```
+
+---
+
+```text
+Learning Strategy
+↓
+may select
+↓
+Transformation
+```
+
 # Relationship Table
 
 | Source | Relationship | Target |
@@ -81,6 +112,9 @@ Transformation
 | Analysis Unit | is represented by | Writing System |
 | Writing System | participates in | Representation Mapping |
 | Representation Mapping | is consumed by | Transformation |
+| Learning Strategy | selects | Analysis Layer |
+| Learning Strategy | selects | Writing System |
+| Learning Strategy | may select | Transformation |
 
 # Architectural Layers
 
