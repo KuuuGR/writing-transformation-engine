@@ -11,6 +11,8 @@ Last Updated:
 
 A Learning Strategy defines how WTE should process textual content for a particular educational purpose. A Learning Strategy selects existing architectural components. It does not create them.
 
+Architectural position and dependencies are documented in [WTE-100 Object Relationships](WTE-100-Object-Relationships.md).
+
 # Motivation
 
 Different educational goals require different processing decisions. For example:

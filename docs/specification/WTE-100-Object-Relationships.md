@@ -12,6 +12,7 @@ Last Updated:
 This document provides a consolidated view of the relationships between architectural concepts already defined by WTE. It introduces no new architectural rules. It exists solely to improve readability and architectural consistency.
 
 Architectural constraints are consolidated in [WTE-101 Architectural Invariants](WTE-101-Architectural-Invariants.md).
+Architectural layers organize existing concepts only. They do not introduce additional behaviour.
 
 # Scope
 
@@ -118,57 +119,80 @@ Transformation
 
 # Architectural Layers
 
-## Linguistic Analysis
+## Execution Layer
+
+Contains:
+
+- Learning Profile
+- Learning Strategy
+
+Purpose:
+Select and coordinate architectural components to achieve an educational objective.
+
+---
+
+## Core Domain
 
 Contains:
 
 - Language
 - Analysis Layer
 - Analysis Unit
-
-Purpose:
-Interpret textual content.
-
----
-
-## Representation
-
-Contains:
-
 - Writing System
 - Representation Mapping
-
-Purpose:
-Represent Analysis Units.
-
----
-
-## Processing
-
-Contains:
-
 - Transformation
 
 Purpose:
-Execute conversions using Representation Mappings.
+Define the educational transformation model.
+
+---
+
+## Infrastructure Layer
+
+Contains:
+
+- Parser
+- Renderer
+
+Purpose:
+Execute processing defined by higher architectural layers.
+
+Parser and Renderer are infrastructure components even though their specifications have not yet been created.
 
 # Dependency Direction
 
 ```text
-Language
+Execution Layer
 ↓
-Analysis Layer
+Core Domain
 ↓
-Analysis Unit
-↓
-Writing System
-↓
-Representation Mapping
-↓
-Transformation
+Infrastructure Layer
 ```
 
-Higher layers never depend on lower processing layers.
+- Higher layers depend on lower layers only through architectural contracts.
+- Lower layers never depend on higher layers.
+- Core Domain remains independent from Execution Layer and Infrastructure Layer.
+
+# Component Position
+
+| Component | Layer |
+|----------|-------|
+| Learning Strategy | Execution Layer |
+| Language | Core Domain |
+| Analysis Layer | Core Domain |
+| Analysis Unit | Core Domain |
+| Writing System | Core Domain |
+| Representation Mapping | Core Domain |
+| Transformation | Core Domain |
+| Parser | Infrastructure Layer |
+| Renderer | Infrastructure Layer |
+
+# Architectural Principles
+
+- Execution Layer coordinates.
+- Core Domain defines architecture.
+- Infrastructure Layer executes processing.
+- Dependencies flow downward only.
 
 # Relationship Principles
 

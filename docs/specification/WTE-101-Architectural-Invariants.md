@@ -11,6 +11,8 @@ Last Updated:
 
 This document collects architectural rules that are already established by the specification. It introduces no new architectural behaviour. Its purpose is to make validation and future implementation easier.
 
+Architectural position and dependency direction are documented in [WTE-100 Object Relationships](WTE-100-Object-Relationships.md).
+
 # Definition
 
 > A rule that must always remain true for every valid WTE implementation.
