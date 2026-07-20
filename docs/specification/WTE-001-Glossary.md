@@ -37,7 +37,7 @@ TODO
 Relationships:
 TODO
 
-## Writing System
+## [Writing System](WTE-006-Writing-System.md)
 Status: TODO
 Definition:
 TODO
@@ -70,7 +70,7 @@ TODO
 Relationships:
 TODO
 
-## Analysis Unit
+## [Analysis Unit](WTE-005-Analysis-Unit.md)
 Status: TODO
 Definition:
 TODO
@@ -81,7 +81,7 @@ TODO
 Relationships:
 TODO
 
-## Representation Mapping
+## [Representation Mapping](WTE-007-Representation-Mapping.md)
 Status: TODO
 Definition:
 TODO
@@ -114,7 +114,7 @@ TODO
 Relationships:
 TODO
 
-## Transformation
+## [Transformation](WTE-008-Transformation.md)
 Status: TODO
 Definition:
 TODO

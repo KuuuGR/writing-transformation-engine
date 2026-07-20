@@ -17,19 +17,24 @@ Before concepts are defined individually, the project requires a stable map of t
 
 # Definition
 
-WTE consists of multiple independent architectural entities:
+WTE consists of multiple independent architectural entities and an architectural relationship.
+
+Architectural entities:
 
 - Text
 - [Language](WTE-003-Language.md)
 - [Analysis Layer](WTE-004-Analysis-Layer.md)
-- Analysis Unit
-- Writing System
-- Representation Mapping
-- Transformation
+- [Analysis Unit](WTE-005-Analysis-Unit.md)
+- [Writing System](WTE-006-Writing-System.md)
+- [Transformation](WTE-008-Transformation.md)
 - Learning Strategy
 - Learning Profile
 - Parser
 - Renderer
+
+Architectural relationship:
+
+- [Representation Mapping](WTE-007-Representation-Mapping.md)
 
 # Responsibilities
 

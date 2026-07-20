@@ -33,9 +33,9 @@ A Language may support one or more Analysis Layers. WTE itself does not define w
 # Responsibilities
 
 - Define one valid analysis of textual content.
-- Specify how text is segmented into Analysis Units.
+- Specify how text is segmented into [Analysis Units](WTE-005-Analysis-Unit.md).
 - Belong to exactly one Language.
-- Remain independent from Writing Systems.
+- Remain independent from [Writing Systems](WTE-006-Writing-System.md).
 - Remain independent from educational strategies.
 
 # Non-Responsibilities
