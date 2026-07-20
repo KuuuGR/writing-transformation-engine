@@ -22,6 +22,9 @@ Whenever a new specification document is created, verify whether existing docume
 
 Only add references where appropriate. Do not rewrite existing content unless necessary for consistency.
 
+The [WTE-100 Object Relationships](../specification/WTE-100-Object-Relationships.md) reference must remain synchronized with the specification.
+The [WTE-101 Architectural Invariants](../specification/WTE-101-Architectural-Invariants.md) reference must remain synchronized with the specification and Accepted ADRs.
+
 ## Stable Terminology
 
 Never introduce synonyms for existing architectural concepts. Always reuse the canonical terminology defined by the specification. If terminology appears inconsistent, report the issue instead of resolving it.

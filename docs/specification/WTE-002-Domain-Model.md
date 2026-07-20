@@ -11,6 +11,9 @@ Last Updated:
 
 This document provides the high-level organization of the WTE domain. It does not define individual concepts.
 
+Relationships between specified concepts are consolidated in [WTE-100 Object Relationships](WTE-100-Object-Relationships.md).
+Architectural constraints are consolidated in [WTE-101 Architectural Invariants](WTE-101-Architectural-Invariants.md).
+
 # Motivation
 
 Before concepts are defined individually, the project requires a stable map of the domain. The goal is to avoid introducing concepts in an arbitrary order.
