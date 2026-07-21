@@ -9,9 +9,11 @@ Last Updated:
 
 # Purpose
 
-A Learning Strategy defines how WTE should process textual content for a particular educational purpose. A Learning Strategy selects existing architectural components. It does not create them.
+A Learning Strategy defines how WTE should process textual content for a particular educational purpose. A Learning Strategy selects existing architectural components. It does not create them. A Learning Strategy coordinates execution but does not perform execution.
 
 Architectural position and dependencies are documented in [WTE-100 Object Relationships](WTE-100-Object-Relationships.md).
+Structural dependencies and execution flow are distinguished by [ADR-0007](../decisions/ADR-0007-Execution-Flow-Is-Independent-From-Structural-Dependencies.md).
+Educational context is provided by [WTE-010 Learning Profile](WTE-010-Learning-Profile.md).
 
 # Motivation
 

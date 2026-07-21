@@ -13,6 +13,7 @@ This document provides a consolidated view of the relationships between architec
 
 Architectural constraints are consolidated in [WTE-101 Architectural Invariants](WTE-101-Architectural-Invariants.md).
 Architectural layers organize existing concepts only. They do not introduce additional behaviour.
+Structural dependencies and execution flow are distinguished by [ADR-0007](../decisions/ADR-0007-Execution-Flow-Is-Independent-From-Structural-Dependencies.md).
 
 # Scope
 
@@ -23,6 +24,7 @@ Architectural layers organize existing concepts only. They do not introduce addi
 - [Representation Mapping](WTE-007-Representation-Mapping.md)
 - [Transformation](WTE-008-Transformation.md)
 - [Learning Strategy](WTE-009-Learning-Strategy.md)
+- [Learning Profile](WTE-010-Learning-Profile.md)
 
 # Relationship Overview
 
@@ -104,6 +106,16 @@ may select
 Transformation
 ```
 
+---
+
+```text
+Learning Profile
+↓
+provides context for
+↓
+Learning Strategy
+```
+
 # Relationship Table
 
 | Source | Relationship | Target |
@@ -116,6 +128,7 @@ Transformation
 | Learning Strategy | selects | Analysis Layer |
 | Learning Strategy | selects | Writing System |
 | Learning Strategy | may select | Transformation |
+| Learning Profile | provides context for | Learning Strategy |
 
 # Architectural Layers
 
@@ -169,14 +182,15 @@ Core Domain
 Infrastructure Layer
 ```
 
-- Higher layers depend on lower layers only through architectural contracts.
-- Lower layers never depend on higher layers.
+- Execution control flows downward.
+- Structural dependencies are defined by the specification.
 - Core Domain remains independent from Execution Layer and Infrastructure Layer.
 
 # Component Position
 
 | Component | Layer |
 |----------|-------|
+| Learning Profile | Execution Layer |
 | Learning Strategy | Execution Layer |
 | Language | Core Domain |
 | Analysis Layer | Core Domain |
@@ -192,7 +206,8 @@ Infrastructure Layer
 - Execution Layer coordinates.
 - Core Domain defines architecture.
 - Infrastructure Layer executes processing.
-- Dependencies flow downward only.
+- Execution control flows downward.
+- Structural dependencies are defined by the specification.
 
 # Relationship Principles
 

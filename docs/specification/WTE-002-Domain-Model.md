@@ -31,7 +31,7 @@ Architectural entities:
 - [Writing System](WTE-006-Writing-System.md)
 - [Transformation](WTE-008-Transformation.md)
 - [Learning Strategy](WTE-009-Learning-Strategy.md)
-- Learning Profile
+- [Learning Profile](WTE-010-Learning-Profile.md)
 - Parser
 - Renderer
 

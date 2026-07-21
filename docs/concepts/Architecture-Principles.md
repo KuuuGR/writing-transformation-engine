@@ -9,6 +9,7 @@ These principles describe the fundamental rules that govern the WTE architecture
 Specification work follows the [Specification Maintenance](Specification-Maintenance.md) standard.
 The authority of Accepted ADRs is established by [ADR-0000](../decisions/ADR-0000-Architectural-Decisions-Are-Normative.md).
 Architectural constraints are consolidated in [WTE-101 Architectural Invariants](../specification/WTE-101-Architectural-Invariants.md).
+Structural dependencies and execution flow are distinguished by [ADR-0007](../decisions/ADR-0007-Execution-Flow-Is-Independent-From-Structural-Dependencies.md).
 
 ## Documentation First
 

@@ -24,6 +24,7 @@ Only add references where appropriate. Do not rewrite existing content unless ne
 
 The [WTE-100 Object Relationships](../specification/WTE-100-Object-Relationships.md) reference must remain synchronized with the specification.
 The [WTE-101 Architectural Invariants](../specification/WTE-101-Architectural-Invariants.md) reference must remain synchronized with the specification and Accepted ADRs.
+Structural dependencies and execution flow are distinguished by [ADR-0007](../decisions/ADR-0007-Execution-Flow-Is-Independent-From-Structural-Dependencies.md).
 
 ## Stable Terminology
 

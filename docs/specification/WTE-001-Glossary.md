@@ -103,7 +103,7 @@ TODO
 Relationships:
 TODO
 
-## Learning Profile
+## [Learning Profile](WTE-010-Learning-Profile.md)
 Status: TODO
 Definition:
 TODO
