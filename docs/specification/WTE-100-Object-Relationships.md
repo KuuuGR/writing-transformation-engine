@@ -116,6 +116,8 @@ provides context for
 Learning Strategy
 ```
 
+Learning Strategy consumes the Learning Profile when selecting architectural components.
+
 # Relationship Table
 
 | Source | Relationship | Target |

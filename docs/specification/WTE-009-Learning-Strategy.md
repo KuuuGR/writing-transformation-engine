@@ -91,10 +91,12 @@ Transformation
 ```text
 Learning Profile
 ↓
-uses
+provides context for
 ↓
 Learning Strategy
 ```
+
+Learning Strategy consumes the Learning Profile when selecting architectural components.
 
 # Examples
 
